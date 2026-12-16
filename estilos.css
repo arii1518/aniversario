@@ -487,7 +487,6 @@ body::before {
     #app-principal { padding: 25px 14px 115px; }
     .seccion { padding: 18px 15px; }
     .galeria { grid-template-columns: 1fr; gap: 15px; }
-    .tarjeta-foto img { height: 340px; object-position: center 12%; }
     .seccion-hero { padding: 34px 14px 24px; }
     .seccion-hero h1 { font-size: clamp(1.75rem,8vw,2.5rem); }
     .fondo-global,
@@ -506,14 +505,13 @@ body::before {
     .grid-contador { gap: 3px; }
     .grid-contador span { font-size: 1.05rem; }
     .grid-contador small { font-size: .56rem; letter-spacing: .5px; }
-    .tarjeta-foto img { height: 300px; object-position: center 12%; }
 }
 @media (prefers-reduced-motion: reduce) {
     *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
 /* =====================================================
-   CONTROL INDIVIDUAL Y ENCUADRE DE CARAS EN CELULAR
+   CONTROL INDIVIDUAL Y ENCUADRE COMPLETO EN CELULAR
    ===================================================== */
 .tarjeta-foto img {
     display: block;
@@ -526,9 +524,11 @@ body::before {
 
 @media (max-width: 600px) {
     .tarjeta-foto img {
-        width: 100%;
-        height: var(--alto-celular, var(--alto-foto, 340px)) !important;
-        object-fit: cover !important;
-        object-position: var(--posicion-celular, var(--posicion-foto, center 12%)) !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: 460px !important;
+        object-fit: contain !important;
+        background: #140e12 !important;
+        margin: 0 auto;
     }
 }

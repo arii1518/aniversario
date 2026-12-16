@@ -25,7 +25,7 @@ body {
     position: relative;
 }
 
-/* Fondo fijo: abarca toda la pantalla bien encuadrado */
+/* Fondo fijo: un poco más alejado y centrado */
 .fondo-global {
     position: fixed;
     inset: 0;
@@ -35,7 +35,7 @@ body {
         linear-gradient(180deg, rgba(18, 12, 16, .28), rgba(14, 9, 13, .48)),
         url("Fotos/fondo-app.jpg.jpeg");
     background-position: center 25%;
-    background-size: cover;
+    background-size: auto 84%;
     background-repeat: no-repeat;
 }
 body::before {
@@ -63,7 +63,7 @@ body::before {
         linear-gradient(135deg, rgba(22, 13, 18, .34), rgba(34, 17, 25, .46)),
         url("Fotos/fondo-app.jpg.jpeg");
     background-position: center 25%;
-    background-size: cover;
+    background-size: auto 84%;
     background-repeat: no-repeat;
     transition: opacity .7s ease, transform .7s ease;
 }
@@ -121,7 +121,7 @@ body::before {
     position: absolute; top: 57%; left: 50%; transform: translate(-50%,-50%);
     width: 132px; padding: 8px 10px; border: 0; border-bottom: 2.5px solid #fff;
     background: transparent; color: #fff; font-size: 1.25rem; font-weight: 700;
-    text-align: center; letter-spacing: 4px; outline: none; z-index: 3;
+    text-align: center; letter-spacing: 4px; outline: none; z-index: 5;
 }
 #input-password::placeholder { color: rgba(255,255,255,.78); letter-spacing: 3px; }
 #input-password:focus { border-bottom-color: var(--amarillo); }
@@ -487,13 +487,13 @@ body::before {
     #app-principal { padding: 25px 14px 115px; }
     .seccion { padding: 18px 15px; }
     .galeria { grid-template-columns: 1fr; gap: 15px; }
-    .tarjeta-foto img { height: 270px; }
+    .tarjeta-foto img { height: 340px; object-position: center 12%; }
     .seccion-hero { padding: 34px 14px 24px; }
     .seccion-hero h1 { font-size: clamp(1.75rem,8vw,2.5rem); }
     .fondo-global,
     #pantalla-inicio {
-        background-size: cover;
-        background-position: center 25%;
+        background-size: auto 78%;
+        background-position: center 22%;
     }
     .contenedor-sobre, .frente-sobre { min-height: 270px; }
     .grid-contador { gap: 4px; }
@@ -506,33 +506,10 @@ body::before {
     .grid-contador { gap: 3px; }
     .grid-contador span { font-size: 1.05rem; }
     .grid-contador small { font-size: .56rem; letter-spacing: .5px; }
-    .tarjeta-foto img { height: 235px; }
+    .tarjeta-foto img { height: 300px; object-position: center 12%; }
 }
 @media (prefers-reduced-motion: reduce) {
     *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-}
-
-/* =====================================================
-   CONTROL INDIVIDUAL DE CADA FOTOGRAFIA
-   Edita los valores style de cada <img> en index.html.
-   alto-foto = alto en computadora; alto-celular = alto en movil.
-   posicion-foto / posicion-celular permiten mover el encuadre.
-   ===================================================== */
-.tarjeta-foto img {
-    display: block;
-    width: 100%;
-    height: var(--alto-foto, 350px) !important;
-    object-fit: cover !important;
-    object-position: var(--posicion-foto, center center) !important;
-    margin: 0 auto;
-}
-@media (max-width: 600px) {
-    .tarjeta-foto img {
-        width: 100%;
-        height: var(--alto-celular, var(--alto-foto, 280px)) !important;
-        object-fit: cover !important;
-        object-position: var(--posicion-celular, var(--posicion-foto, center center)) !important;
-    }
 }
 
 /* =====================================================

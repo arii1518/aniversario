@@ -1215,3 +1215,131 @@ body::before {
     }
 }
 ```
+
+/* ==========================================
+   NUEVA COMBINACIÓN DE COLORES
+   TEXTOS BLANCOS Y TÍTULOS AZUL/MORADO
+   ========================================== */
+
+/* TODOS LOS TEXTOS EN BLANCO */
+body,
+body p,
+body span,
+body small,
+body label,
+body li,
+body strong,
+body em,
+body button,
+body input,
+body textarea,
+.descripcion-capitulo,
+.texto-foto p,
+.tarjeta-mensaje p,
+.carta p,
+.pista-candado,
+.error-password,
+.etiqueta-nota,
+.badge-capitulo {
+    color: #ffffff !important;
+}
+
+/* TÍTULOS CON DEGRADADO AZUL Y MORADO */
+.seccion-hero h1,
+.titulo-seccion,
+.titulo-contador,
+.texto-foto h3,
+.carta h3 {
+    background: linear-gradient(
+        100deg,
+        #65c7ff 0%,
+        #8b9dff 45%,
+        #c18aff 100%
+    ) !important;
+
+    background-size: 200% auto !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+
+    -webkit-text-fill-color: transparent !important;
+
+    color: #a78bfa !important;
+
+    filter: drop-shadow(0 2px 8px rgba(112, 145, 255, .35));
+
+    animation: tituloAzulMorado 6s ease-in-out infinite;
+}
+
+/* ANIMACIÓN DE LOS TÍTULOS */
+@keyframes tituloAzulMorado {
+    0%, 100% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+}
+
+/* ENCABEZADOS DE NOTAS */
+.etiqueta-nota {
+    color: #ffffff !important;
+}
+
+/* TEXTO DE LOS BOTONES */
+.btn-abrir,
+.btn-cancion-seccion,
+.controles-musica button {
+    color: #ffffff !important;
+}
+
+/* NÚMEROS DEL CONTADOR */
+.grid-contador span {
+    color: #ffffff !important;
+}
+
+/* ETIQUETAS DEL CONTADOR */
+.grid-contador small {
+    color: #ffffff !important;
+}
+
+/* BORDES AZULADOS Y MORADOS EN LOS CAPÍTULOS */
+.seccion {
+    border-color: rgba(139, 157, 255, .35);
+}
+
+/* RESPLANDOR AZUL Y MORADO EN EL TÍTULO PRINCIPAL */
+.seccion-hero {
+    border-color: rgba(139, 157, 255, .40);
+}
+
+/* TÍTULOS DE LAS FOTOGRAFÍAS */
+.texto-foto h3 {
+    filter: drop-shadow(0 2px 7px rgba(139, 157, 255, .35));
+}
+
+/* ENCABEZADO DEL CONTADOR */
+.titulo-contador {
+    text-align: center;
+}
+
+/* TEXTO DE LA CARTA */
+.carta p {
+    color: #ffffff !important;
+}
+
+/* FIRMA DE LA CARTA */
+.carta .firma {
+    color: #c18aff !important;
+}
+
+/* MENSAJES MÁS LEGIBLES */
+.tarjeta-mensaje p {
+    color: #ffffff !important;
+}
+
+/* TEXTO DEL REPRODUCTOR */
+#nombre-cancion {
+    color: #ffffff !important;
+}

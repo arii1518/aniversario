@@ -1,18 +1,26 @@
 ```css
 /* ==========================================
    ANIVERSARIO - ESTILOS COMPLETOS
+   TEXTOS BLANCOS Y TITULOS AZUL / MORADO
    ========================================== */
 
 :root {
     --bg-negro: #120d10;
     --bg-tarjeta: rgba(24, 16, 22, 0.88);
     --bg-elevado: rgba(44, 28, 38, 0.94);
-    --acento-calido: #f3b58d;
-    --amarillo: #f5d18c;
-    --rosa: #eb8cb2;
-    --vino: #c97b9b;
-    --blanco: #fffaf7;
-    --texto-suave: #f5ece9;
+
+    --acento-calido: #8295ff;
+    --amarillo: #a78bfa;
+    --rosa: #65c7ff;
+    --vino: #c18aff;
+
+    --blanco: #ffffff;
+    --texto-suave: #ffffff;
+
+    --azul: #65c7ff;
+    --azul-medio: #8295ff;
+    --morado: #a78bfa;
+    --morado-claro: #c18aff;
 }
 
 * {
@@ -28,7 +36,7 @@ html {
 
 body {
     background: #140e12;
-    color: var(--blanco);
+    color: #ffffff;
     font-family: 'Montserrat', sans-serif;
     min-height: 100vh;
     overflow-x: hidden;
@@ -36,7 +44,7 @@ body {
 }
 
 /* ==========================================
-   FONDO GLOBAL - PANTALLA COMPLETA
+   FONDO GLOBAL
    ========================================== */
 
 .fondo-global {
@@ -46,7 +54,6 @@ body {
     height: 100%;
     z-index: -2;
     background-color: #140e12;
-
     background-image:
         linear-gradient(
             180deg,
@@ -54,7 +61,6 @@ body {
             rgba(14, 9, 13, .30)
         ),
         url("Fotos/fondo-app.jpg.jpeg");
-
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -68,7 +74,7 @@ body::before {
     pointer-events: none;
     background: radial-gradient(
         ellipse at 50% 0%,
-        rgba(235, 140, 178, .12),
+        rgba(130, 149, 255, .12),
         transparent 58%
     );
 }
@@ -94,7 +100,6 @@ body::before {
     overflow: hidden;
 
     background-color: #140e12;
-
     background-image:
         linear-gradient(
             135deg,
@@ -117,10 +122,10 @@ body::before {
     pointer-events: none;
 
     background-image:
-        radial-gradient(2px 2px at 15% 25%, rgba(255,244,232,.75) 50%, transparent 60%),
-        radial-gradient(2px 2px at 80% 20%, rgba(255,220,234,.75) 50%, transparent 60%),
-        radial-gradient(2.5px 2.5px at 70% 75%, rgba(245,209,140,.7) 50%, transparent 60%),
-        radial-gradient(2px 2px at 25% 80%, rgba(255,235,225,.7) 50%, transparent 60%);
+        radial-gradient(2px 2px at 15% 25%, rgba(255,255,255,.75) 50%, transparent 60%),
+        radial-gradient(2px 2px at 80% 20%, rgba(190,190,255,.75) 50%, transparent 60%),
+        radial-gradient(2.5px 2.5px at 70% 75%, rgba(180,150,255,.7) 50%, transparent 60%),
+        radial-gradient(2px 2px at 25% 80%, rgba(255,255,255,.7) 50%, transparent 60%);
 
     background-size: 280px 280px;
     opacity: .5;
@@ -150,7 +155,7 @@ body::before {
     gap: 18px;
     padding: 34px 24px 28px;
 
-    border: 1px solid rgba(255,235,228,.22);
+    border: 1px solid rgba(255,255,255,.22);
     border-radius: 30px;
 
     background: linear-gradient(
@@ -164,7 +169,7 @@ body::before {
 
     box-shadow:
         0 24px 65px rgba(0,0,0,.42),
-        0 0 38px rgba(235,140,178,.14),
+        0 0 38px rgba(130,149,255,.14),
         inset 0 1px 0 rgba(255,255,255,.16);
 
     animation: entradaTarjeta .9s ease both;
@@ -172,17 +177,17 @@ body::before {
 
 .acceso-corazon-wrapper::before {
     content: "UNA SORPRESA PARA TI";
-    color: #ffe6d8;
+    color: #ffffff;
     font-size: .68rem;
     font-weight: 700;
     letter-spacing: 4px;
     text-align: center;
-    text-shadow: 0 0 14px rgba(243,181,141,.45);
+    text-shadow: 0 0 14px rgba(130,149,255,.45);
 }
 
 .acceso-corazon-wrapper::after {
     content: "✧  ♡  ✧";
-    color: #f7d2c4;
+    color: #c18aff;
     font-size: 1.1rem;
     letter-spacing: 8px;
 }
@@ -213,24 +218,24 @@ body::before {
 .svg-candado-grande {
     width: 100%;
     height: 100%;
-    filter: drop-shadow(0 12px 28px rgba(236,72,153,.42));
+    filter: drop-shadow(0 12px 28px rgba(130,149,255,.42));
 }
 
 .cuerpo-corazon {
     fill: url(#gradienteCorazon);
-    stroke: var(--blanco);
+    stroke: #ffffff;
     stroke-width: 5;
 }
 
 #arco-candado {
-    stroke: var(--amarillo);
+    stroke: #a78bfa;
     transition: transform .45s ease, stroke .45s ease;
     transform-origin: 168px 95px;
 }
 
 .candado-grande.desbloqueado #arco-candado {
     transform: rotate(-34deg) translateY(-6px);
-    stroke: var(--acento-calido);
+    stroke: #65c7ff;
 }
 
 @keyframes latidoCorazon {
@@ -246,9 +251,9 @@ body::before {
     width: 132px;
     padding: 8px 10px;
     border: 0;
-    border-bottom: 2.5px solid #fff;
+    border-bottom: 2.5px solid #ffffff;
     background: transparent;
-    color: #fff;
+    color: #ffffff;
     font-size: 1.25rem;
     font-weight: 700;
     text-align: center;
@@ -263,11 +268,11 @@ body::before {
 }
 
 #input-password:focus {
-    border-bottom-color: var(--amarillo);
+    border-bottom-color: #8295ff;
 }
 
 .pista-candado {
-    color: #fff2ec;
+    color: #ffffff;
     font-size: .86rem;
     line-height: 1.5;
     text-align: center;
@@ -284,20 +289,20 @@ body::before {
 
     background: linear-gradient(
         110deg,
-        #d87b9e,
-        #c46b82,
-        #e59384
+        #527dce,
+        #8065c9,
+        #a16bd1
     );
 
     background-size: 200% auto;
-    color: #fff;
+    color: #ffffff;
     font-size: 1rem;
     font-weight: 700;
     letter-spacing: .5px;
     cursor: pointer;
 
     box-shadow:
-        0 9px 26px rgba(196,107,130,.36),
+        0 9px 26px rgba(103,107,201,.36),
         inset 0 1px 2px rgba(255,255,255,.35);
 
     transition: transform .25s ease, box-shadow .25s ease;
@@ -306,7 +311,7 @@ body::before {
 
 .btn-abrir:hover {
     transform: translateY(-3px);
-    box-shadow: 0 13px 32px rgba(216,123,158,.48);
+    box-shadow: 0 13px 32px rgba(130,149,255,.48);
 }
 
 .btn-abrir:active {
@@ -320,7 +325,7 @@ body::before {
 
 .error-password {
     min-height: 18px;
-    color: #ffe08a;
+    color: #ffffff;
     font-size: .82rem;
     font-weight: 600;
     text-align: center;
@@ -358,13 +363,13 @@ body::before {
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
 
-    border: 1px solid rgba(243, 181, 141, .45);
+    border: 1px solid rgba(130,149,255,.45);
     border-radius: 18px;
     z-index: 1000;
 
     box-shadow:
         0 12px 32px rgba(0,0,0,.52),
-        0 0 18px rgba(235,140,178,.14);
+        0 0 18px rgba(130,149,255,.14);
 }
 
 .info-cancion {
@@ -383,7 +388,7 @@ body::before {
 
 #nombre-cancion {
     display: block;
-    color: #fff;
+    color: #ffffff;
     font-size: .77rem;
     font-weight: 700;
     white-space: nowrap;
@@ -402,9 +407,9 @@ body::before {
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    border: 1px solid rgba(255,255,255,.2);
-    background: rgba(56, 36, 48, .95);
-    color: #fff;
+    border: 1px solid rgba(180,170,255,.45);
+    background: linear-gradient(135deg,#385d9c,#7050a8);
+    color: #ffffff;
     font-size: .88rem;
     cursor: pointer;
 
@@ -416,7 +421,7 @@ body::before {
 }
 
 .controles-musica button:hover {
-    background: #a85678;
+    background: #8065c9;
 }
 
 .controles-musica button:active {
@@ -441,7 +446,7 @@ body::before {
     margin: 0 0 42px;
     padding: 40px 20px 28px;
 
-    border: 1px solid rgba(255,232,222,.22);
+    border: 1px solid rgba(139,157,255,.4);
     border-radius: 28px;
     overflow: hidden;
 
@@ -460,6 +465,7 @@ body::before {
 
 .seccion-hero h1 {
     display: inline-block;
+    position: relative;
     max-width: 100%;
     margin: 0 auto 28px;
     padding: 0 4px 18px;
@@ -472,10 +478,9 @@ body::before {
 
     background: linear-gradient(
         105deg,
-        #fff6e8 4%,
-        #f7c8d9 36%,
-        #f6d59e 68%,
-        #ffe6c7 96%
+        #54c8ff 0%,
+        #8295ff 45%,
+        #c58aff 100%
     );
 
     background-size: 220% auto;
@@ -483,7 +488,7 @@ body::before {
     background-clip: text;
     -webkit-text-fill-color: transparent;
 
-    filter: drop-shadow(0 3px 12px rgba(224,151,167,.28));
+    filter: drop-shadow(0 3px 12px rgba(130,149,255,.35));
     animation: tituloResplandor 7s ease-in-out infinite;
 }
 
@@ -496,8 +501,8 @@ body::before {
     padding: 0 13px;
 
     font: 1.2rem Georgia,serif;
-    color: #f6c9dc;
-    -webkit-text-fill-color: #f6c9dc;
+    color: #c18aff;
+    -webkit-text-fill-color: #c18aff;
     background: #22151d;
 }
 
@@ -505,9 +510,9 @@ body::before {
 .seccion-hero::after {
     content: "✦";
     position: absolute;
-    color: rgba(255,218,170,.85);
+    color: #a78bfa;
     font-size: 1.05rem;
-    text-shadow: 0 0 14px rgba(255,205,150,.8);
+    text-shadow: 0 0 14px rgba(130,149,255,.8);
     animation: brilloTitulo 3.2s ease-in-out infinite;
     pointer-events: none;
 }
@@ -553,7 +558,7 @@ body::before {
     );
 
     backdrop-filter: blur(12px);
-    border: 1px solid rgba(243, 181, 141, 0.36);
+    border: 1px solid rgba(139,157,255,.4);
     border-radius: 22px;
     padding: 20px 16px 22px;
 
@@ -575,15 +580,20 @@ body::before {
     font-size: .64rem;
     font-weight: 700;
     letter-spacing: 2.2px;
-    color: var(--acento-calido);
-    background: rgba(243, 181, 141, 0.12);
-    border: 1px solid rgba(243, 181, 141, 0.35);
+    color: #ffffff;
+    background: rgba(130,149,255,.12);
+    border: 1px solid rgba(130,149,255,.35);
     padding: 4px 12px;
     border-radius: 999px;
 }
 
 .titulo-contador {
-    color: var(--amarillo);
+    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
     font-family: 'Cinzel', Georgia, serif;
     font-size: .86rem;
     letter-spacing: 1.2px;
@@ -611,7 +621,7 @@ body::before {
 
     border-radius: 16px;
     padding: 13px 6px 11px;
-    border: 1px solid rgba(255, 236, 224, 0.12);
+    border: 1px solid rgba(139,157,255,.2);
 
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
 
@@ -622,24 +632,26 @@ body::before {
     transform: translateY(-2px);
 }
 
-.bloque-dias { border-top: 2.5px solid var(--rosa); }
-.bloque-horas { border-top: 2.5px solid var(--acento-calido); }
-.bloque-minutos { border-top: 2.5px solid var(--vino); }
-.bloque-segundos { border-top: 2.5px solid var(--amarillo); }
+.bloque-dias,
+.bloque-horas,
+.bloque-minutos,
+.bloque-segundos {
+    border-top: 2.5px solid #8295ff;
+}
 
 .grid-contador span {
     display: block;
     font-size: clamp(1.2rem, 3.8vw, 1.65rem);
     font-weight: 700;
     line-height: 1.15;
-    color: #fff;
+    color: #ffffff;
     font-variant-numeric: tabular-nums;
 }
 
 .grid-contador small {
     display: block;
     margin-top: 4px;
-    color: #ebd8d2;
+    color: #ffffff;
     font-size: .64rem;
     letter-spacing: 1.1px;
     text-transform: uppercase;
@@ -647,7 +659,7 @@ body::before {
 }
 
 .separador-tiempo {
-    color: rgba(245, 209, 140, 0.8);
+    color: #c18aff;
     font-size: .95rem;
     font-weight: 700;
     user-select: none;
@@ -662,7 +674,7 @@ body::before {
     margin-bottom: 42px;
     padding: 22px;
 
-    border: 1px solid rgba(255,235,228,.16);
+    border: 1px solid rgba(139,157,255,.35);
     border-radius: 24px;
 
     background: rgba(20, 13, 18, .74);
@@ -675,7 +687,7 @@ body::before {
 
     transition: opacity .7s ease, transform .7s ease;
 
-    --acento: var(--acento-calido);
+    --acento: #8295ff;
 }
 
 .seccion.visible {
@@ -683,14 +695,14 @@ body::before {
     transform: translateY(0);
 }
 
-.tema-azul { --acento: var(--acento-calido); }
-.tema-violeta { --acento: var(--vino); }
-.tema-rosa { --acento: var(--rosa); }
-.tema-amarillo { --acento: var(--amarillo); }
+.tema-azul { --acento: #65c7ff; }
+.tema-violeta { --acento: #a78bfa; }
+.tema-rosa { --acento: #c18aff; }
+.tema-amarillo { --acento: #8295ff; }
 
 .badge-capitulo {
     display: inline-block;
-    color: #fff;
+    color: #ffffff;
     background: rgba(38, 22, 31, .88);
     border: 1px solid var(--acento);
     padding: 5px 12px;
@@ -702,16 +714,21 @@ body::before {
 }
 
 .titulo-seccion {
-    color: #fff;
+    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
     font-family: 'Cinzel',serif;
     font-size: clamp(1.25rem,4vw,1.65rem);
     line-height: 1.35;
     margin-bottom: 8px;
-    text-shadow: 0 2px 12px rgba(0,0,0,.4);
+    filter: drop-shadow(0 2px 8px rgba(130,149,255,.35));
 }
 
 .descripcion-capitulo {
-    color: var(--texto-suave);
+    color: #ffffff;
     font-size: .88rem;
     line-height: 1.65;
     margin-bottom: 17px;
@@ -719,9 +736,13 @@ body::before {
 
 .btn-cancion-seccion {
     width: 100%;
-    background: rgba(54, 34, 46, .94);
-    color: #fff;
-    border: 1px solid var(--acento);
+    background: linear-gradient(
+        110deg,
+        rgba(55,91,155,.85),
+        rgba(103,70,151,.9)
+    );
+    color: #ffffff;
+    border: 1px solid #9b8bff;
     border-radius: 14px;
     padding: 12px 14px;
     margin-bottom: 18px;
@@ -734,8 +755,8 @@ body::before {
 
 .btn-cancion-seccion:hover,
 .btn-cancion-seccion.activa {
-    background: linear-gradient(135deg, #a85476, #d4826a);
-    border-color: #fff;
+    background: linear-gradient(135deg,#477fca,#9066d5);
+    border-color: #ffffff;
 }
 
 /* ==========================================
@@ -753,7 +774,7 @@ body::before {
     min-width: 0;
     overflow: hidden;
     border-radius: 18px;
-    border: 1px solid rgba(255,235,228,.18);
+    border: 1px solid rgba(139,157,255,.4);
 
     background: rgba(24, 16, 22, .94);
 
@@ -767,12 +788,12 @@ body::before {
 
     box-shadow:
         0 16px 32px rgba(0,0,0,.48),
-        0 0 15px rgba(235,140,178,.14);
+        0 0 15px rgba(130,149,255,.2);
 }
 
 .tarjeta-foto.borde-luminoso {
-    border: 1.5px solid var(--rosa);
-    box-shadow: 0 12px 28px rgba(235,140,178,.2);
+    border: 1.5px solid #a78bfa;
+    box-shadow: 0 12px 28px rgba(130,149,255,.2);
 }
 
 .tarjeta-foto img {
@@ -789,14 +810,19 @@ body::before {
 }
 
 .texto-foto h3 {
-    color: var(--acento);
+    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
     font-size: .96rem;
     line-height: 1.4;
     margin-bottom: 5px;
 }
 
 .texto-foto p {
-    color: #f2e8e4;
+    color: #ffffff;
     font-size: .82rem;
     line-height: 1.5;
 }
@@ -822,7 +848,7 @@ body::before {
 
     backdrop-filter: blur(10px);
 
-    border: 1px solid rgba(255, 232, 224, 0.14);
+    border: 1px solid rgba(139,157,255,.25);
     border-radius: 18px;
     padding: 16px 20px 18px;
 
@@ -835,9 +861,9 @@ body::before {
     transform: translateY(-2px);
 }
 
-.tarjeta-mensaje.nota-uno { border-left: 4px solid var(--vino); }
-.tarjeta-mensaje.nota-dos { border-left: 4px solid var(--rosa); }
-.tarjeta-mensaje.nota-tres { border-left: 4px solid var(--acento-calido); }
+.tarjeta-mensaje.nota-uno { border-left: 4px solid #8295ff; }
+.tarjeta-mensaje.nota-dos { border-left: 4px solid #65c7ff; }
+.tarjeta-mensaje.nota-tres { border-left: 4px solid #c18aff; }
 
 .encabezado-nota {
     display: flex;
@@ -847,27 +873,24 @@ body::before {
 }
 
 .etiqueta-nota {
+    color: #ffffff;
     font-size: .65rem;
     font-weight: 700;
     letter-spacing: 1.8px;
     text-transform: uppercase;
     padding: 3px 9px;
     border-radius: 8px;
-    background: rgba(255, 236, 226, 0.07);
+    background: rgba(139,157,255,.12);
 }
-
-.nota-uno .etiqueta-nota { color: var(--vino); }
-.nota-dos .etiqueta-nota { color: var(--rosa); }
-.nota-tres .etiqueta-nota { color: var(--acento-calido); }
 
 .pin-nota {
     font-size: .95rem;
-    color: var(--amarillo);
+    color: #c18aff;
     opacity: 0.92;
 }
 
 .tarjeta-mensaje p {
-    color: #fff9f6;
+    color: #ffffff;
     font-size: .92rem;
     line-height: 1.68;
     font-style: normal;
@@ -898,7 +921,7 @@ body::before {
 
     backdrop-filter: blur(8px);
 
-    border: 1.5px solid var(--rosa);
+    border: 1.5px solid #a78bfa;
     border-radius: 20px;
 
     transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
@@ -906,7 +929,7 @@ body::before {
 
 .contenedor-sobre:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(235, 140, 178, 0.24);
+    box-shadow: 0 14px 32px rgba(130,149,255,.24);
 }
 
 .frente-sobre {
@@ -923,8 +946,8 @@ body::before {
 
     background: linear-gradient(
         135deg,
-        rgba(235, 140, 178, 0.14),
-        rgba(243, 181, 141, 0.10)
+        rgba(130,149,255,.14),
+        rgba(193,138,255,.10)
     );
 }
 
@@ -937,12 +960,12 @@ body::before {
 
     background: linear-gradient(
         180deg,
-        rgba(235, 140, 178, 0.22),
-        rgba(243, 181, 141, 0.08)
+        rgba(130,149,255,.22),
+        rgba(193,138,255,.08)
     );
 
     clip-path: polygon(0 0, 100% 0, 50% 100%);
-    border-bottom: 1px solid rgba(255, 235, 228, 0.14);
+    border-bottom: 1px solid rgba(139,157,255,.2);
 
     pointer-events: none;
     transition: transform .45s ease, opacity .45s ease;
@@ -955,8 +978,8 @@ body::before {
     pointer-events: none;
 
     background:
-        linear-gradient(28deg, transparent 49.4%, rgba(235, 140, 178, 0.28) 49.8%, rgba(235, 140, 178, 0.28) 50.2%, transparent 50.6%) left bottom / 50.5% 55% no-repeat,
-        linear-gradient(-28deg, transparent 49.4%, rgba(243, 181, 141, 0.26) 49.8%, rgba(243, 181, 141, 0.26) 50.2%, transparent 50.6%) right bottom / 50.5% 55% no-repeat;
+        linear-gradient(28deg, transparent 49.4%, rgba(130,149,255,.28) 49.8%, rgba(130,149,255,.28) 50.2%, transparent 50.6%) left bottom / 50.5% 55% no-repeat,
+        linear-gradient(-28deg, transparent 49.4%, rgba(193,138,255,.26) 49.8%, rgba(193,138,255,.26) 50.2%, transparent 50.6%) right bottom / 50.5% 55% no-repeat;
 }
 
 .contenido-sobre {
@@ -988,13 +1011,13 @@ body::before {
 
     background: linear-gradient(
         135deg,
-        rgba(235, 140, 178, 0.28),
-        rgba(243, 181, 141, 0.24)
+        rgba(130,149,255,.28),
+        rgba(193,138,255,.24)
     );
 
-    border: 1.5px solid rgba(255, 238, 230, 0.45);
+    border: 1.5px solid rgba(255,255,255,.45);
 
-    box-shadow: 0 10px 24px rgba(235, 140, 178, 0.32);
+    box-shadow: 0 10px 24px rgba(130,149,255,.32);
 
     transition: transform .3s ease;
 }
@@ -1005,9 +1028,9 @@ body::before {
 
 .frente-sobre .texto-sobre {
     display: inline-block;
-    color: #fff;
+    color: #ffffff;
 
-    background: linear-gradient(135deg, var(--rosa), #c8747c);
+    background: linear-gradient(135deg,#527dce,#9066d5);
 
     border: 1px solid rgba(255,255,255,.35);
     border-radius: 30px;
@@ -1048,20 +1071,26 @@ body::before {
 }
 
 .carta h3 {
-    color: var(--amarillo);
+    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
     font: 1.15rem 'Cinzel',serif;
     margin-bottom: 10px;
 }
 
 .carta p {
-    color: #fff;
+    color: #ffffff;
     font-size: .88rem;
     line-height: 1.65;
     margin-bottom: 12px;
 }
 
 .carta .firma {
-    color: var(--rosa);
+    color: #c18aff;
+    -webkit-text-fill-color: #c18aff;
     font-weight: 700;
     text-align: right;
     margin-bottom: 0;
@@ -1091,8 +1120,8 @@ body::before {
 }
 
 /* ==========================================
-   CONTROL INDIVIDUAL DE FOTOGRAFÍAS
-   NO MODIFICAR EL FONDO GLOBAL
+   CONTROL INDIVIDUAL DE FOTOGRAFIAS
+   CAMBIA CADA FOTO DESDE SUS VARIABLES
    ========================================== */
 
 .tarjeta-foto img {
@@ -1107,12 +1136,11 @@ body::before {
 }
 
 /* ==========================================
-   ADAPTACIÓN PARA CELULARES
+   ADAPTACION PARA CELULARES
    ========================================== */
 
 @media (max-width: 600px) {
 
-    /* FONDO: TODA LA PANTALLA */
     .fondo-global,
     #pantalla-inicio {
         background-size: cover;
@@ -1141,7 +1169,7 @@ body::before {
         font-size: clamp(1.75rem,8vw,2.5rem);
     }
 
-    /* LAS OTRAS FOTOS SE QUEDAN COMO ESTABAN */
+    /* LAS FOTOS SE ADAPTAN A CELULARES */
     .tarjeta-foto img {
         width: 100% !important;
         height: auto !important;
@@ -1200,6 +1228,73 @@ body::before {
 }
 
 /* ==========================================
+   COLORES DEFINITIVOS Y PRIORIDAD DE TEXTOS
+   ========================================== */
+
+/* TEXTOS BLANCOS */
+#app-principal p,
+#app-principal span,
+#app-principal small,
+#app-principal label,
+#app-principal li,
+#app-principal strong,
+#app-principal em,
+#app-principal b,
+#app-principal .descripcion-capitulo,
+#app-principal .texto-foto p,
+#app-principal .tarjeta-mensaje p,
+#app-principal .carta p,
+#app-principal .badge-capitulo,
+#app-principal .etiqueta-nota,
+#app-principal .grid-contador span,
+#app-principal .grid-contador small,
+#nombre-cancion,
+.pista-candado,
+.error-password {
+    color: #ffffff !important;
+}
+
+/* TITULOS AZUL Y MORADO */
+#app-principal h1,
+#app-principal h2,
+#app-principal h3,
+#app-principal .titulo-seccion,
+#app-principal .titulo-contador,
+#app-principal .texto-foto h3,
+#app-principal .carta h3 {
+    background: linear-gradient(
+        100deg,
+        #65c7ff 0%,
+        #8295ff 48%,
+        #c18aff 100%
+    ) !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+
+    filter: drop-shadow(0 2px 8px rgba(112,145,255,.35));
+}
+
+/* FIRMA MORADA */
+#app-principal .carta .firma {
+    background: none !important;
+    -webkit-text-fill-color: #c18aff !important;
+    color: #c18aff !important;
+}
+
+/* BOTONES CON TEXTO BLANCO */
+#app-principal button,
+#app-principal button span,
+.btn-abrir,
+.btn-cancion-seccion,
+.controles-musica button {
+    -webkit-text-fill-color: #ffffff !important;
+    color: #ffffff !important;
+}
+
+/* ==========================================
    ACCESIBILIDAD
    ========================================== */
 
@@ -1215,131 +1310,3 @@ body::before {
     }
 }
 ```
-
-/* ==========================================
-   NUEVA COMBINACIÓN DE COLORES
-   TEXTOS BLANCOS Y TÍTULOS AZUL/MORADO
-   ========================================== */
-
-/* TODOS LOS TEXTOS EN BLANCO */
-body,
-body p,
-body span,
-body small,
-body label,
-body li,
-body strong,
-body em,
-body button,
-body input,
-body textarea,
-.descripcion-capitulo,
-.texto-foto p,
-.tarjeta-mensaje p,
-.carta p,
-.pista-candado,
-.error-password,
-.etiqueta-nota,
-.badge-capitulo {
-    color: #ffffff !important;
-}
-
-/* TÍTULOS CON DEGRADADO AZUL Y MORADO */
-.seccion-hero h1,
-.titulo-seccion,
-.titulo-contador,
-.texto-foto h3,
-.carta h3 {
-    background: linear-gradient(
-        100deg,
-        #65c7ff 0%,
-        #8b9dff 45%,
-        #c18aff 100%
-    ) !important;
-
-    background-size: 200% auto !important;
-
-    -webkit-background-clip: text !important;
-    background-clip: text !important;
-
-    -webkit-text-fill-color: transparent !important;
-
-    color: #a78bfa !important;
-
-    filter: drop-shadow(0 2px 8px rgba(112, 145, 255, .35));
-
-    animation: tituloAzulMorado 6s ease-in-out infinite;
-}
-
-/* ANIMACIÓN DE LOS TÍTULOS */
-@keyframes tituloAzulMorado {
-    0%, 100% {
-        background-position: 0% center;
-    }
-
-    50% {
-        background-position: 100% center;
-    }
-}
-
-/* ENCABEZADOS DE NOTAS */
-.etiqueta-nota {
-    color: #ffffff !important;
-}
-
-/* TEXTO DE LOS BOTONES */
-.btn-abrir,
-.btn-cancion-seccion,
-.controles-musica button {
-    color: #ffffff !important;
-}
-
-/* NÚMEROS DEL CONTADOR */
-.grid-contador span {
-    color: #ffffff !important;
-}
-
-/* ETIQUETAS DEL CONTADOR */
-.grid-contador small {
-    color: #ffffff !important;
-}
-
-/* BORDES AZULADOS Y MORADOS EN LOS CAPÍTULOS */
-.seccion {
-    border-color: rgba(139, 157, 255, .35);
-}
-
-/* RESPLANDOR AZUL Y MORADO EN EL TÍTULO PRINCIPAL */
-.seccion-hero {
-    border-color: rgba(139, 157, 255, .40);
-}
-
-/* TÍTULOS DE LAS FOTOGRAFÍAS */
-.texto-foto h3 {
-    filter: drop-shadow(0 2px 7px rgba(139, 157, 255, .35));
-}
-
-/* ENCABEZADO DEL CONTADOR */
-.titulo-contador {
-    text-align: center;
-}
-
-/* TEXTO DE LA CARTA */
-.carta p {
-    color: #ffffff !important;
-}
-
-/* FIRMA DE LA CARTA */
-.carta .firma {
-    color: #c18aff !important;
-}
-
-/* MENSAJES MÁS LEGIBLES */
-.tarjeta-mensaje p {
-    color: #ffffff !important;
-}
-
-/* TEXTO DEL REPRODUCTOR */
-#nombre-cancion {
-    color: #ffffff !important;
-}

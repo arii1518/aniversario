@@ -35,7 +35,7 @@ body {
         linear-gradient(180deg, rgba(18, 12, 16, .28), rgba(14, 9, 13, .48)),
         url("Fotos/fondo-app.jpg.jpeg");
     background-position: center 25%;
-    background-size: auto 84%;
+    background-size: cover;
     background-repeat: no-repeat;
 }
 body::before {

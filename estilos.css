@@ -518,32 +518,19 @@ body::before {
    alto-foto = alto en computadora; alto-celular = alto en movil.
    posicion-foto / posicion-celular permiten mover el encuadre.
    ===================================================== */
-/* =====================================================
-   CONTROL INDIVIDUAL DE CADA FOTOGRAFÍA
-   NO MODIFICA EL FONDO
-   ===================================================== */
-
 .tarjeta-foto img {
     display: block;
     width: 100%;
     height: var(--alto-foto, 350px) !important;
-
-    /* MUESTRA LA FOTOGRAFÍA COMPLETA */
-    object-fit: contain !important;
-
+    object-fit: cover !important;
     object-position: var(--posicion-foto, center center) !important;
     margin: 0 auto;
-    background: rgba(20, 13, 18, 0.95);
 }
-
 @media (max-width: 600px) {
     .tarjeta-foto img {
         width: 100%;
         height: var(--alto-celular, var(--alto-foto, 280px)) !important;
-
-        /* EVITA RECORTES EN ANDROID */
-        object-fit: contain !important;
-
+        object-fit: cover !important;
         object-position: var(--posicion-celular, var(--posicion-foto, center center)) !important;
     }
 }

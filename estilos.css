@@ -476,19 +476,11 @@ body::before {
     font-weight: 700;
     letter-spacing: .025em;
 
-    background: linear-gradient(
-        105deg,
-        #54c8ff 0%,
-        #8295ff 45%,
-        #c58aff 100%
-    );
+    color: #65c7ff;
+    -webkit-text-fill-color: #65c7ff;
+    background: none;
 
-    background-size: 220% auto;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    filter: drop-shadow(0 3px 12px rgba(130,149,255,.35));
+    filter: drop-shadow(0 3px 12px rgba(101,199,255,.35));
     animation: tituloResplandor 7s ease-in-out infinite;
 }
 
@@ -529,8 +521,8 @@ body::before {
 }
 
 @keyframes tituloResplandor {
-    0%,100% { background-position: 0% center; }
-    50% { background-position: 100% center; }
+    0%,100% { filter: drop-shadow(0 3px 12px rgba(101,199,255,.35)); }
+    50% { filter: drop-shadow(0 3px 16px rgba(101,199,255,.55)); }
 }
 
 @keyframes brilloTitulo {
@@ -588,11 +580,9 @@ body::before {
 }
 
 .titulo-contador {
-    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    color: #65c7ff;
+    -webkit-text-fill-color: #65c7ff;
+    background: none;
 
     font-family: 'Cinzel', Georgia, serif;
     font-size: .86rem;
@@ -714,17 +704,15 @@ body::before {
 }
 
 .titulo-seccion {
-    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    color: #b78aff;
+    -webkit-text-fill-color: #b78aff;
+    background: none;
 
     font-family: 'Cinzel',serif;
     font-size: clamp(1.25rem,4vw,1.65rem);
     line-height: 1.35;
     margin-bottom: 8px;
-    filter: drop-shadow(0 2px 8px rgba(130,149,255,.35));
+    filter: drop-shadow(0 2px 8px rgba(183,138,255,.35));
 }
 
 .descripcion-capitulo {
@@ -810,11 +798,9 @@ body::before {
 }
 
 .texto-foto h3 {
-    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    color: #b78aff;
+    -webkit-text-fill-color: #b78aff;
+    background: none;
 
     font-size: .96rem;
     line-height: 1.4;
@@ -1071,11 +1057,9 @@ body::before {
 }
 
 .carta h3 {
-    background: linear-gradient(100deg,#65c7ff,#8295ff,#c18aff);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    color: #65c7ff;
+    -webkit-text-fill-color: #65c7ff;
+    background: none;
 
     font: 1.15rem 'Cinzel',serif;
     margin-bottom: 10px;
@@ -1089,8 +1073,8 @@ body::before {
 }
 
 .carta .firma {
-    color: #c18aff;
-    -webkit-text-fill-color: #c18aff;
+    color: #b78aff;
+    -webkit-text-fill-color: #b78aff;
     font-weight: 700;
     text-align: right;
     margin-bottom: 0;
@@ -1228,10 +1212,12 @@ body::before {
 }
 
 /* ==========================================
-   COLORES DEFINITIVOS Y PRIORIDAD DE TEXTOS
+   COLORES DEFINITIVOS
+   TITULOS ALTERNADOS AZUL Y MORADO
    ========================================== */
 
-/* TEXTOS BLANCOS */
+/* TODOS LOS TEXTOS NORMALES EN BLANCO */
+
 #app-principal p,
 #app-principal span,
 #app-principal small,
@@ -1254,37 +1240,79 @@ body::before {
     color: #ffffff !important;
 }
 
-/* TITULOS AZUL Y MORADO */
-#app-principal h1,
-#app-principal h2,
-#app-principal h3,
-#app-principal .titulo-seccion,
-#app-principal .titulo-contador,
-#app-principal .texto-foto h3,
-#app-principal .carta h3 {
-    background: linear-gradient(
-        100deg,
-        #65c7ff 0%,
-        #8295ff 48%,
-        #c18aff 100%
-    ) !important;
+/* TITULO PRINCIPAL: AZUL */
 
-    -webkit-background-clip: text !important;
-    background-clip: text !important;
-    -webkit-text-fill-color: transparent !important;
-    color: transparent !important;
-
-    filter: drop-shadow(0 2px 8px rgba(112,145,255,.35));
+#app-principal .seccion-hero h1 {
+    background: none !important;
+    color: #65c7ff !important;
+    -webkit-text-fill-color: #65c7ff !important;
+    filter: drop-shadow(0 3px 12px rgba(101,199,255,.4));
 }
 
-/* FIRMA MORADA */
+/* TITULOS DE CAPITULOS: MORADO */
+
+#app-principal .titulo-seccion {
+    background: none !important;
+    color: #b78aff !important;
+    -webkit-text-fill-color: #b78aff !important;
+    filter: drop-shadow(0 2px 8px rgba(183,138,255,.35));
+}
+
+/* TITULO DEL CONTADOR: AZUL */
+
+#app-principal .titulo-contador {
+    background: none !important;
+    color: #65c7ff !important;
+    -webkit-text-fill-color: #65c7ff !important;
+}
+
+/* TITULOS DE FOTOGRAFIAS: MORADO */
+
+#app-principal .texto-foto h3 {
+    background: none !important;
+    color: #b78aff !important;
+    -webkit-text-fill-color: #b78aff !important;
+}
+
+/* TITULO DE LA CARTA: AZUL */
+
+#app-principal .carta h3 {
+    background: none !important;
+    color: #65c7ff !important;
+    -webkit-text-fill-color: #65c7ff !important;
+}
+
+/* FIRMA DE LA CARTA: MORADO */
+
 #app-principal .carta .firma {
     background: none !important;
-    -webkit-text-fill-color: #c18aff !important;
-    color: #c18aff !important;
+    color: #b78aff !important;
+    -webkit-text-fill-color: #b78aff !important;
+    font-weight: 700;
+}
+
+/* OTROS TITULOS H1, H2 Y H3: ALTERNADOS */
+
+#app-principal h1:not(.seccion-hero h1) {
+    color: #65c7ff !important;
+    -webkit-text-fill-color: #65c7ff !important;
+    background: none !important;
+}
+
+#app-principal h2 {
+    color: #b78aff !important;
+    -webkit-text-fill-color: #b78aff !important;
+    background: none !important;
+}
+
+#app-principal h3:not(.texto-foto h3):not(.carta h3) {
+    color: #65c7ff !important;
+    -webkit-text-fill-color: #65c7ff !important;
+    background: none !important;
 }
 
 /* BOTONES CON TEXTO BLANCO */
+
 #app-principal button,
 #app-principal button span,
 .btn-abrir,

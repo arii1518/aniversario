@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Aniversario</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Fondo global -->
+    <div class="fondo-global"></div>
+
+    <!-- Audio principal -->
+    <audio id="audio-fondo" preload="auto"></audio>
+
+    <!-- PANTALLA DE CONTRASEÑA -->
+    <section id="pantalla-inicio">
+        <div class="acceso-corazon-wrapper">
+
+            <div class="candado-grande" id="candado-corazon">
+
+                <svg viewBox="0 0 240 245" class="svg-candado-grande" aria-hidden="true">
+
+                    <defs>
+                        <linearGradient id="gradienteCorazon" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ff9dce"/>
+                            <stop offset="55%" stop-color="#ec4899"/>
+                            <stop offset="100%" stop-color="#a855f7"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Arco del candado -->
+                    <path
+                        id="arco-candado"
+                        d="M72 95 V62 A48 48 0 0 1 168 62 V95"
+                        fill="none"
+                        stroke-width="15"
+                        stroke-linecap="round"
+                    />
+
+                    <!-- Corazón -->
+                    <path
+                        class="cuerpo-corazon"
+                        d="M120 226 C120 226 24 162 24 104 C24 72 48 52 76 52 C96 52 112 63 120 77 C128 63 144 52 164 52 C192 52 216 72 216 104 C216 162 120 226 120 226 Z"
+                    />
+
+                </svg>
+
+                <!-- Contraseña -->
+                <input
+                    type="password"
+                    id="input-password"
+                    inputmode="numeric"
+                    placeholder="••••••"
+                    autocomplete="off"
+                    aria-label="Contraseña"
+                >
+
+            </div>
+
+            <p class="pista-candado">
+                La contraseña es nuestro aniversario
+            </p>
+
+            <button id="btn-iniciar" class="btn-abrir">
+                Abrir
+            </button>
+
+            <p id="error-password" class="error-password"></p>
+
+        </div>
+    </section>
+
+    <!-- REPRODUCTOR DE MÚSICA -->
+    <div id="barra-musica" class="reproductor-flotante oculto">
+
+        <div class="info-cancion">
+            <span class="nota-musical">🎵</span>
+            <span id="nombre-cancion"></span>
+        </div>
+
+        <div class="controles-musica">
+            <button id="btn-prev" title="Anterior">⏮️</button>
+            <button id="btn-play-pause" title="Pausar/Reproducir">⏸️</button>
+            <button id="btn-next" title="Siguiente">⏭️</button>
+        </div>
+
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="app-principal" class="oculto">
+
+        <!-- ENCABEZADO Y CONTADOR -->
+        <header class="seccion-hero">
+
+            <h1>Feliz Aniversario, Mi Amor</h1>
+
+            <div class="caja-contador">
+
+                <div class="cabecera-contador">
+                    <span class="etiqueta-fecha-contador">DESDE EL 17 DE AGOSTO DE 2026</span>
+                    <p class="titulo-contador">
+                        Tiempo escribiendo nuestro futuro
+                    </p>
+                </div>
+
+                <div id="contador" class="grid-contador">
+
+                    <div class="bloque-tiempo bloque-dias">
+                        <span id="dias">00</span>
+                        <small>Días</small>
+                    </div>
+
+                    <span class="separador-tiempo" aria-hidden="true">♡</span>
+
+                    <div class="bloque-tiempo bloque-horas">
+                        <span id="horas">00</span>
+                        <small>Horas</small>
+                    </div>
+
+                    <span class="separador-tiempo" aria-hidden="true">:</span>
+
+                    <div class="bloque-tiempo bloque-minutos">
+                        <span id="minutos">00</span>
+                        <small>Min</small>
+                    </div>
+
+                    <span class="separador-tiempo" aria-hidden="true">:</span>
+
+                    <div class="bloque-tiempo bloque-segundos">
+                        <span id="segundos">00</span>
+                        <small>Seg</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- CAPÍTULO I: FIFA -->
+        <section class="seccion tema-azul" data-seccion="fifa">
+
+            <span class="badge-capitulo">UNA EXPERIENCIA INOLVIDABLE</span>
+
+            <h2 class="titulo-seccion">
+                EN DONDE NOS CONOCIMOS: FIFA 2026⚽
+            </h2>
+
+            <p class="descripcion-capitulo">
+                El 14 de junio de 2026 nos vimos por primera vez, sin imaginar todo lo que construiríamos juntos.
+            </p>
+
+            <div class="galeria">
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/fifa1.jpg.jpeg" alt="Recuerdo FIFA 1" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>NUESTRAS MEJORES PLATICAS</h3>
+                        <p>Lo más bonito de cada partido siempre era quedarnos platicando al final.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/fifa2.jpg.jpeg" alt="Recuerdo FIFA 2" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>UNA EXPERIENCIA MÁS</h3>
+                        <p>Nuestra frase favorita, y el inicio de las mejores aventuras a tu lado.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+                    <img src="Fotos/fifa3.jpg.jpeg" alt="Recuerdo FIFA 3" loading="lazy" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+                    <div class="texto-foto">
+                        <h3>MÁS QUE UN PARTIDO</h3>
+                        <p>Cada momento compartido fue la excusa perfecta para conocernos más.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CAPÍTULO II: CARNE ASADA -->
+        <section class="seccion tema-violeta" data-seccion="asada" data-cancion-auto="0">
+
+            <span class="badge-capitulo">
+                NUESTRA PRIMERA SALIDA
+            </span>
+
+            <h2 class="titulo-seccion">
+                UNA CARNITA ASADA🔥🥩
+            </h2>
+
+            <p class="descripcion-capitulo">
+                Nuestra primera salida fue hacer una carne asada como todo sueño regio.
+            </p>
+
+            <button class="btn-cancion-seccion" data-cancion="0">
+                🎶 Que lo nuestro se quede nuestro - Fara Fara Duo
+            </button>
+
+            <div class="galeria">
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/asada1.jpg.jpeg" alt="Carne asada 1" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>NUESTRA PRIMERA SALIDA</h3>
+                        <p>Dos pares de botas y el inicio de la mejor historia a tu lado.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/asada2.jpg.jpeg" alt="Carne asada 2" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>CON TODO EL ESTILO</h3>
+                        <p>Frente al asador y luciendo mi jersey de rayados que me diste; ese detalle me encantó.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+                    <img src="Fotos/asada3.jpg.jpeg" alt="Carne asada 3" loading="lazy" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+                    <div class="texto-foto">
+                        <h3>MI PARRILLERO FAVORITO</h3>
+                        <p>No hacía falta nada más: solo tú, yo y una tarde que se quedó en mi corazón.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CAPÍTULO III: BODA -->
+        <section class="seccion tema-rosa" data-seccion="boda" data-cancion-auto="1">
+
+            <span class="badge-capitulo">
+                 NUESTRA BODA
+            </span>
+
+            <h2 class="titulo-seccion">
+                El Día Que Nos Casamos 💍
+            </h2>
+
+            <p class="descripcion-capitulo">
+                El día más especial de nuestras vidas.
+            </p>
+
+            <button class="btn-cancion-seccion" data-cancion="1">
+                🎶 La Magia de Conectar - Edén Muñoz
+            </button>
+
+            <div class="galeria">
+
+                <div class="tarjeta-foto borde-luminoso">
+
+                    <img src="Fotos/boda1.jpg.jpeg" alt="Boda 1" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>NUESTRO COMPROMISO DE AMOR</h3>
+                        <p>Prometiéndonos amor, respeto y estar juntos siempre.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto borde-luminoso">
+
+                    <img src="Fotos/boda2.jpg.jpeg" alt="Boda 2" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>EL DÍA QUE DIJIMOS SÍ</h3>
+                        <p>Mirarte ahí a mi lado fue confirmar que todos mis sueños se cumplieron contigo.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto borde-luminoso">
+                    <img src="Fotos/boda3.jpg.jpeg" alt="Boda 3" loading="lazy" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+                    <div class="texto-foto">
+                        <h3>PARA TODA LA VIDA</h3>
+                        <p>Un recuerdo de la promesa que hicimos juntos.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CAPÍTULO IV: NUESTRO DÍA A DÍA -->
+        <section class="seccion tema-amarillo" data-seccion="uni" data-cancion-auto="2">
+
+            <span class="badge-capitulo">
+                NUESTRO DÍA A DÍA
+            </span>
+
+            <h2 class="titulo-seccion">
+                Nuestros Momentos✨
+            </h2>
+
+            <p class="descripcion-capitulo">
+                Fotos de nuestro día a día y el recuerdo de cuando ibas por mí a la UNI.
+            </p>
+
+            <button class="btn-cancion-seccion" data-cancion="2">
+                🎶 EoO - Bad Bunny
+            </button>
+
+            <div class="galeria">
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/nosotros1.jpg.jpeg" alt="Nosotros 1" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>NUESTRAS SALIDAS</h3>
+                        <p>Porque contigo hasta el plan más sencillo se convierte en mi momento favorito del día.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+
+                    <img src="Fotos/nosotros2.jpg.jpeg" alt="Nosotros 2" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+
+                    <div class="texto-foto">
+                        <h3>MI LIC HERMOSO</h3>
+                        <p>Ese día me sorprendiste con este ramo hermoso cuando fuiste por mí a la uni; nunca voy a olvidar la emoción de verte llegar así y hacerme sentir tan amada.</p>
+                    </div>
+
+                </div>
+
+                <div class="tarjeta-foto">
+                    <img src="Fotos/nosotros3.jpg.jpeg" alt="Nosotros 3" loading="lazy" style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;">
+                    <div class="texto-foto">
+                        <h3>MI LUGAR FAVORITO</h3>
+                        <p>Donde sea, mientras sea a tu lado.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MENSAJES BONITOS -->
+        <section class="seccion tema-violeta" data-seccion="notas">
+
+            <span class="badge-capitulo">NOTAS DE AMOR</span>
+
+            <h2 class="titulo-seccion">
+                Palabras Para Ti 💌
+            </h2>
+
+            <p class="descripcion-capitulo">
+                Pequeños recordatorios de todo lo que significas en mi vida.
+            </p>
+
+            <div class="lista-mensajes">
+
+                <article class="tarjeta-mensaje nota-uno">
+                    <div class="encabezado-nota">
+                        <span class="etiqueta-nota">MI HOGAR</span>
+                        <span class="pin-nota" aria-hidden="true">✦</span>
+                    </div>
+                    <p>
+                        Eres mi lugar seguro en el mundo, mi mejor amigo y el amor más bonito que pude pedirle a la vida.
+                    </p>
+                </article>
+
+                <article class="tarjeta-mensaje nota-dos">
+                    <div class="encabezado-nota">
+                        <span class="etiqueta-nota">LO QUE AMO DE TI</span>
+                        <span class="pin-nota" aria-hidden="true">♡</span>
+                    </div>
+                    <p>
+                        Contigo entendí que el amor bonito está en los detalles de todos los días, en nuestras pláticas y en cada aventura juntos.
+                    </p>
+                </article>
+
+                <article class="tarjeta-mensaje nota-tres">
+                    <div class="encabezado-nota">
+                        <span class="etiqueta-nota">SIEMPRE TÚ</span>
+                        <span class="pin-nota" aria-hidden="true">✧</span>
+                    </div>
+                    <p>
+                        Si la vida me diera a elegir mil veces, mil veces volvería a buscarte, a coincidir contigo y a decirte que sí para toda la vida.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CARTA INTERACTIVA -->
+        <section class="seccion tema-rosa" data-seccion="carta">
+
+            <h2 class="titulo-seccion">
+                Una Carta Para Ti
+            </h2>
+
+            <div class="contenedor-sobre" id="sobre">
+
+                <div class="frente-sobre">
+                    <div class="solapa-sobre" aria-hidden="true"></div>
+                    <div class="cuerpo-sobre-decoracion" aria-hidden="true"></div>
+                    <div class="contenido-sobre">
+                        <span class="sello-sobre">💌</span>
+                        <span class="texto-sobre">Toca el sobre para abrir</span>
+                    </div>
+                </div>
+
+                <div class="carta">
+
+                    <h3>Mi esposo hermoso,</h3>
+
+                    <p>
+                        Entre partidos, carne asada y el día en que nos unimos para siempre, cada etapa contigo ha tenido su propia magia. Gracias por amarme tan bonito y por hacerme sentir la mujer más afortunada. ¡Feliz aniversario Mi LIC!
+                    </p>
+
+                    <p class="firma">
+                        TE AMO MUCHISIMO ✨
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

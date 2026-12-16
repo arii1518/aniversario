@@ -1,0 +1,37 @@
+PROYECTO DE ANIVERSARIO - CODIGOS COMPLETOS
+
+ESTRUCTURA
+- index.html: contenido y fotografías.
+- estilos.css: diseño y tamaños de imágenes.
+- script.js: música y funcionamiento.
+- Fotos/: fotografías y fondo.
+- musica/: canciones MP3.
+
+AJUSTAR CADA FOTOGRAFIA POR SEPARADO
+Abre index.html y busca el style="..." que aparece en cada etiqueta <img>.
+Ejemplo:
+style="--alto-foto:350px; --alto-celular:280px; --posicion-foto:center center; --posicion-celular:center center;"
+
+- --alto-foto: altura en computadora.
+- --alto-celular: altura en celular.
+- --posicion-foto: encuadre en computadora.
+- --posicion-celular: encuadre en celular.
+
+Puedes cambiar cada valor sin afectar las otras fotografías. Para mover el encuadre usa
+center top, center center, center bottom o porcentajes como 50% 35%.
+
+FIFA tiene 3 fotografías. El ZIP original incluía una referencia fifa4 que no tenía
+archivo de imagen; se quitó esa tarjeta para evitar una imagen rota.
+
+Las referencias a imágenes se ajustaron a los nombres reales .jpg.jpeg que vienen
+en la carpeta Fotos.
+
+MUSICA
+FIFA permanece sin música. La página intenta reproducir automáticamente la canción
+asignada al entrar a los capítulos siguientes. Algunos navegadores bloquean el sonido
+automático; si sucede, pulsa reproducir una vez y luego los cambios de capítulo
+intentarán cambiar la canción automáticamente.
+
+PARA ABRIR
+Descomprime el ZIP, abre la carpeta FINAL en Visual Studio Code y ejecuta index.html
+con Live Server.

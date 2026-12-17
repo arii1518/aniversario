@@ -626,8 +626,7 @@ body::before {
     height: auto;
     aspect-ratio: var(--proporcion-foto, 4 / 3);
     object-fit: cover;
-    object-position: var(--posicion-foto, center 12%);
-    background: #2c1e26;
+    object-position: var(--posicion-foto, center 15%);
     margin: 0;
 }
 
@@ -862,7 +861,7 @@ body::before {
 }
 
 /* =====================================================
-   ANDROID / MÓVIL: FOTOS LLENAS Y BIEN ENCUADRADAS
+   ANDROID / MÓVIL: SIN ESPACIOS VACÍOS Y BIEN ENCUADRADAS
    ===================================================== */
 @media (max-width: 768px) {
     #app-principal {
@@ -886,7 +885,7 @@ body::before {
         height: auto;
         aspect-ratio: var(--proporcion-celular, 4 / 5);
         object-fit: cover;
-        object-position: var(--posicion-celular, center 10%);
+        object-position: var(--posicion-celular, center 12%);
         margin: 0;
     }
 
@@ -948,7 +947,7 @@ body::before {
 
     .tarjeta-foto img {
         aspect-ratio: var(--proporcion-celular, 4 / 5);
-        object-position: var(--posicion-celular, center 10%);
+        object-position: var(--posicion-celular, center 12%);
     }
 }
 

@@ -518,36 +518,36 @@ body::before {
    alto-foto = alto en computadora; alto-celular = alto en movil.
    posicion-foto / posicion-celular permiten mover el encuadre.
    ===================================================== */
+/* =====================================================
+   ENCUADRE LIMPIO EN LAPTOP Y ANDROID (SIN HUECOS)
+   ===================================================== */
+.galeria {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+    width: 100% !important;
+}
+
 .tarjeta-foto img {
-    display: block;
-    width: 100%;
-    height: var(--alto-foto, 350px) !important;
+    display: block !important;
+    width: 100% !important;
+    height: var(--alto-foto, 260px) !important;
     object-fit: cover !important;
-    object-position: var(--posicion-foto, center center) !important;
-    margin: 0 auto;
+    object-position: var(--posicion-foto, center 20%) !important;
+    background: transparent !important;
+    margin: 0 !important;
 }
 
 @media (max-width: 600px) {
-    .tarjeta-foto img {
-        width: 100%;
-        height: var(--alto-celular, 250px) !important;
-        object-fit: cover !important;
-        object-position: var(--posicion-celular, center 20%) !important;
+    .galeria {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
     }
-}
 
-@media (max-width: 380px) {
-    .tarjeta-foto img {
-        height: var(--alto-celular, 220px) !important;
-    }
-}
-  @media (max-width: 600px) {
     .tarjeta-foto img {
         width: 100% !important;
-        height: auto !important;
-        max-height: 420px !important;
-        object-fit: contain !important;
-        object-position: center center !important;
-        background: rgba(20, 13, 18, 0.92);
+        height: var(--alto-celular, var(--alto-foto, 245px)) !important;
+        object-fit: cover !important;
+        object-position: var(--posicion-celular, var(--posicion-foto, center 20%)) !important;
     }
 }

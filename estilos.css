@@ -307,16 +307,39 @@ body::before {
     background: linear-gradient(135deg, #a85476, #d4826a); border-color: #fff;
 }
 
-/* Galerías: dos columnas en escritorio y una en móvil */
-.galeria { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 17px; width: 100%; }
+/* Galerías: sin huecos y encuadre equilibrado en laptop y Android */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+}
 .tarjeta-foto {
-    min-width: 0; overflow: hidden; border-radius: 18px; border: 1px solid rgba(255,235,228,.18);
-    background: rgba(24, 16, 22, .94); box-shadow: 0 12px 25px rgba(0,0,0,.38);
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(255,235,228,.18);
+    background: rgba(24, 16, 22, .94);
+    box-shadow: 0 12px 25px rgba(0,0,0,.38);
     transition: transform .3s ease, box-shadow .3s ease;
 }
-.tarjeta-foto:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0,0,0,.48), 0 0 15px rgba(235,140,178,.14); }
-.tarjeta-foto.borde-luminoso { border: 1.5px solid var(--rosa); box-shadow: 0 12px 28px rgba(235,140,178,.2); }
-.tarjeta-foto img { width: 100%; height: 230px; object-fit: cover; object-position: center; display: block; background: #2c1e26; }
+.tarjeta-foto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(0,0,0,.48), 0 0 15px rgba(235,140,178,.14);
+}
+.tarjeta-foto.borde-luminoso {
+    border: 1.5px solid var(--rosa);
+    box-shadow: 0 12px 28px rgba(235,140,178,.2);
+}
+.tarjeta-foto img {
+    display: block;
+    width: 100%;
+    height: var(--alto-foto, 290px);
+    object-fit: cover;
+    object-position: var(--posicion-foto, center 18%);
+    background: #2c1e26;
+    margin: 0;
+}
 .texto-foto { padding: 13px 15px 16px; }
 .texto-foto h3 { color: var(--acento); font-size: .96rem; line-height: 1.4; margin-bottom: 5px; }
 .texto-foto p { color: #f2e8e4; font-size: .82rem; line-height: 1.5; }
@@ -486,8 +509,16 @@ body::before {
 @media (max-width: 600px) {
     #app-principal { padding: 25px 14px 115px; }
     .seccion { padding: 18px 15px; }
-    .galeria { grid-template-columns: 1fr; gap: 15px; }
-    .tarjeta-foto img { height: var(--alto-celular, 250px); object-position: var(--posicion-celular, center 20%); }
+    .galeria {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .tarjeta-foto img {
+        width: 100%;
+        height: var(--alto-celular, 310px);
+        object-fit: cover;
+        object-position: var(--posicion-celular, var(--posicion-foto, center 15%));
+    }
     .seccion-hero { padding: 34px 14px 24px; }
     .seccion-hero h1 { font-size: clamp(1.75rem,8vw,2.5rem); }
     .fondo-global,
@@ -500,54 +531,18 @@ body::before {
     .bloque-tiempo { padding: 11px 3px 9px; border-radius: 13px; }
     .separador-tiempo { font-size: .8rem; }
 }
+
 @media (max-width: 380px) {
     .candado-grande { width: 225px; height: 230px; }
     .acceso-corazon-wrapper { padding: 27px 16px 23px; }
     .grid-contador { gap: 3px; }
     .grid-contador span { font-size: 1.05rem; }
     .grid-contador small { font-size: .56rem; letter-spacing: .5px; }
-    .tarjeta-foto img { height: var(--alto-celular, 220px); }
+    .tarjeta-foto img {
+        height: var(--alto-celular, 275px);
+    }
 }
+
 @media (prefers-reduced-motion: reduce) {
     *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-}
-
-/* =====================================================
-   CONTROL INDIVIDUAL DE CADA FOTOGRAFIA
-   Edita los valores style de cada <img> en index.html.
-   alto-foto = alto en computadora; alto-celular = alto en movil.
-   posicion-foto / posicion-celular permiten mover el encuadre.
-   ===================================================== */
-/* =====================================================
-   ENCUADRE LIMPIO EN LAPTOP Y ANDROID (SIN HUECOS)
-   ===================================================== */
-.galeria {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 16px !important;
-    width: 100% !important;
-}
-
-.tarjeta-foto img {
-    display: block !important;
-    width: 100% !important;
-    height: var(--alto-foto, 260px) !important;
-    object-fit: cover !important;
-    object-position: var(--posicion-foto, center 20%) !important;
-    background: transparent !important;
-    margin: 0 !important;
-}
-
-@media (max-width: 600px) {
-    .galeria {
-        grid-template-columns: 1fr !important;
-        gap: 14px !important;
-    }
-
-    .tarjeta-foto img {
-        width: 100% !important;
-        height: var(--alto-celular, var(--alto-foto, 245px)) !important;
-        object-fit: cover !important;
-        object-position: var(--posicion-celular, var(--posicion-foto, center 20%)) !important;
-    }
 }

@@ -541,3 +541,13 @@ body::before {
         height: var(--alto-celular, 220px) !important;
     }
 }
+  @media (max-width: 600px) {
+    .tarjeta-foto img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 420px !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+        background: rgba(20, 13, 18, 0.92);
+    }
+}

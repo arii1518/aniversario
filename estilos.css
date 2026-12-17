@@ -592,11 +592,11 @@ body::before {
     border-color: #fff;
 }
 
-/* Galerías y fotos individuales (Laptop + Teléfono) */
+/* Galerías y fotos individuales */
 .galeria {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+    gap: 17px;
     width: 100%;
 }
 
@@ -623,7 +623,7 @@ body::before {
 .tarjeta-foto img {
     display: block;
     width: 100%;
-    height: var(--alto-foto, 290px);
+    height: var(--alto-foto, 260px);
     object-fit: cover;
     object-position: var(--posicion-foto, center 18%);
     background: #2c1e26;
@@ -708,7 +708,7 @@ body::before {
     font-weight: 400;
 }
 
-/* Carta interactiva: sobre grande ocupando todo el recuadro */
+/* Carta interactiva */
 .contenedor-sobre {
     position: relative;
     width: 100%;
@@ -860,7 +860,7 @@ body::before {
     100% { transform: translateY(-105vh) scale(1.2); opacity: 0; }
 }
 
-/* Teléfono / Android */
+/* Android / Móvil */
 @media (max-width: 768px) {
     #app-principal {
         padding: 25px 14px 115px;
@@ -880,9 +880,9 @@ body::before {
     .tarjeta-foto img {
         display: block;
         width: 100%;
-        height: var(--alto-celular, 315px);
+        height: var(--alto-celular, 320px);
         object-fit: cover;
-        object-position: var(--posicion-celular, var(--posicion-foto, center 16%));
+        object-position: var(--posicion-celular, center 15%);
         margin: 0;
     }
 
@@ -943,8 +943,8 @@ body::before {
     }
 
     .tarjeta-foto img {
-        height: var(--alto-celular, 280px);
-        object-position: var(--posicion-celular, var(--posicion-foto, center 16%));
+        height: var(--alto-celular, 285px);
+        object-position: var(--posicion-celular, center 15%);
     }
 }
 
